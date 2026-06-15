@@ -1,0 +1,9 @@
+Es importante porque esto permite que las personas, las comunidades u otros colectivos
+puedan construir sus propias herramientas con tecnologías como Node.js, además, permite
+democratizar el desarrollo web, esto logra que se disminuyan las brechas tecnologicas
+y se avance hacia la soberanía tecnológica. Al ser una tecnología que muchas personas 
+podemos dominar se facilita el desarrollo de proyectos, plataformas colaborativas, 
+aplicaciones que podemos utilizar en tiempo real, entre otras. En definitiva, Node.js
+transforma de forma positiva el tejido social y digital en las comunidades, en la 
+actualidad su implementación empodera e incentiva la participación de la comunidad en
+entornos digitales.  
